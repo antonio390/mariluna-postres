@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mariluna Postres - Delicias Artesanales</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Font Awesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- HEADER / NAVEGACIÓN -->
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <img src="images/Logo.jpg" alt="Mariluna Postres" class="logo-img">
+                    <span>Mariluna Postres</span>
+                </div>
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#productos">Productos</a></li>
+                    <li><a href="#pedidos">Hacer Pedido</a></li>
+                    <li><a href="#ubicacion">Ubicación</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- SECCIÓN HERO / INICIO -->
+    <section id="inicio" class="hero">
+        <!-- Slider de imágenes de fondo -->
+        <div class="hero-slider">
+            <div class="slide active">
+                <img src="images/18_años.png" alt="Postres Mariluna 1">
+            </div>
+            <div class="slide">
+                <img src="images/Corazon.png" alt="Postres Mariluna 2">
+            </div>
+            <div class="slide">
+                <img src="images/Dragon Ball Z.png" alt="Postres Mariluna 3">
+            </div>
+            <div class="slide">
+                <img src="images/mariposa.png" alt="Postres Mariluna 4">
+            </div>
+            <div class="slide">
+                <img src="images/Logo.jpg" alt="Postres Mariluna 5">
+            </div>
+            <div class="hero-overlay"></div>
+        </div>
+
+        <!-- Contenido sobre el slider -->
+        <div class="hero-content">
+            <div class="hero-logo">
+                <img src="images/Logo.jpg" alt="Mariluna Postres Logo">
+            </div>
+            <h1 class="hero-title">Mariluna Postres</h1>
+            <p class="hero-subtitle">🧁 Mi pasión convertida en arte, mi arte en detalle y el detalle en momentos 🍰</p>
+            <div class="hero-buttons">
+                <a href="#productos" class="btn btn-primary">Ver Productos</a>
+                <a href="#pedidos" class="btn btn-secondary">Hacer Pedido</a>
+            </div>
+            <div class="social-links">
+                <a href="https://www.instagram.com/mariluna_postres?igsh=cXo3cnkyMnpidjNv" target="_blank" class="social-btn instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://wa.me/573133265069" target="_blank" class="social-btn whatsapp">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="https://www.facebook.com/mariluna.postres.5" target="_blank" class="social-btn facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- Indicadores del slider -->
+        <div class="slider-indicators">
+            <span class="indicator active" data-slide="0"></span>
+            <span class="indicator" data-slide="1"></span>
+            <span class="indicator" data-slide="2"></span>
+            <span class="indicator" data-slide="3"></span>
+            <span class="indicator" data-slide="4"></span>
+        </div>
+
+        <!-- Botones de navegación -->
+        <button class="slider-btn prev" id="prevSlide">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="slider-btn next" id="nextSlide">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+    </section>
+
+    <!-- SECCIÓN PRODUCTOS -->
+    <section id="productos" class="productos">
+        <div class="container">
+            <h2 class="section-title">Nuestros Deliciosos Productos</h2>
+            <p class="section-subtitle">Hechos con ingredientes de la mejor calidad</p>
+            
+            <div class="productos-grid">
+                <!-- Producto 1 -->
+                <div class="producto-card">
+                    <div class="producto-image">
+                        <i class="fas fa-birthday-cake"></i>
+                        <div class="producto-overlay">
+                            <button class="btn-ver-mas" onclick="verProducto('Tortas Personalizadas')">Ver Más</button>
+                        </div>
+                    </div>
+                    <div class="producto-info">
+                        <h3>Tortas Personalizadas</h3>
+                        <p>Diseños únicos para tus celebraciones especiales</p>
+                        <span class="precio">Desde $50.000</span>
+                        <button class="btn-pedir" onclick="pedirProducto('Tortas Personalizadas')">
+                            <i class="fab fa-whatsapp"></i> Pedir Ahora
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Producto 2 -->
+                <div class="producto-card">
+                    <div class="producto-image">
+                        <i class="fas fa-cupcake"></i>
+                        <div class="producto-overlay">
+                            <button class="btn-ver-mas" onclick="verProducto('Cupcakes')">Ver Más</button>
+                        </div>
+                    </div>
+                    <div class="producto-info">
+                        <h3>Cupcakes</h3>
+                        <p>Variedad de sabores y decoraciones encantadoras</p>
+                        <span class="precio">$3.500 c/u</span>
+                        <button class="btn-pedir" onclick="pedirProducto('Cupcakes')">
+                            <i class="fab fa-whatsapp"></i> Pedir Ahora
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Producto 3 -->
+                <div class="producto-card">
+                    <div class="producto-image">
+                        <i class="fas fa-cookie"></i>
+                        <div class="producto-overlay">
+                            <button class="btn-ver-mas" onclick="verProducto('Galletas Decoradas')">Ver Más</button>
+                        </div>
+                    </div>
+                    <div class="producto-info">
+                        <h3>Galletas Decoradas</h3>
+                        <p>Perfectas para regalos y eventos temáticos</p>
+                        <span class="precio">$2.500 c/u</span>
+                        <button class="btn-pedir" onclick="pedirProducto('Galletas Decoradas')">
+                            <i class="fab fa-whatsapp"></i> Pedir Ahora
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Producto 4 -->
+                <div class="producto-card">
+                    <div class="producto-image">
+                        <i class="fas fa-ice-cream"></i>
+                        <div class="producto-overlay">
+                            <button class="btn-ver-mas" onclick="verProducto('Postres en Copa')">Ver Más</button>
+                        </div>
+                    </div>
+                    <div class="producto-info">
+                        <h3>Postres en Copa</h3>
+                        <p>Mousse, tiramisú, cheesecake y más</p>
+                        <span class="precio">$8.000 c/u</span>
+                        <button class="btn-pedir" onclick="pedirProducto('Postres en Copa')">
+                            <i class="fab fa-whatsapp"></i> Pedir Ahora
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Producto 5 -->
+                <div class="producto-card">
+                    <div class="producto-image">
+                        <i class="fas fa-bread-slice"></i>
+                        <div class="producto-overlay">
+                            <button class="btn-ver-mas" onclick="verProducto('Brownies y Blondies')">Ver Más</button>
+                        </div>
+                    </div>
+                    <div class="producto-info">
+                        <h3>Brownies y Blondies</h3>
+                        <p>Chocolatosos, con nueces o chips de chocolate</p>
+                        <span class="precio">$4.000 c/u</span>
+                        <button class="btn-pedir" onclick="pedirProducto('Brownies y Blondies')">
+                            <i class="fab fa-whatsapp"></i> Pedir Ahora
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Producto 6 -->
+                <div class="producto-card">
+                    <div class="producto-image">
+                        <i class="fas fa-candy-cane"></i>
+                        <div class="producto-overlay">
+                            <button class="btn-ver-mas" onclick="verProducto('Cake Pops')">Ver Más</button>
+                        </div>
+                    </div>
+                    <div class="producto-info">
+                        <h3>Cake Pops</h3>
+                        <p>Mini tortas en palito, ideales para fiestas</p>
+                        <span class="precio">$3.000 c/u</span>
+                        <button class="btn-pedir" onclick="pedirProducto('Cake Pops')">
+                            <i class="fab fa-whatsapp"></i> Pedir Ahora
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN HACER PEDIDO -->
+    <section id="pedidos" class="pedidos">
+        <div class="container">
+            <h2 class="section-title">Realiza tu Pedido</h2>
+            <p class="section-subtitle">Llena el formulario y nos contactaremos contigo por WhatsApp</p>
+            
+            <form class="pedido-form" id="pedidoForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="nombre"><i class="fas fa-user"></i> Nombre Completo *</label>
+                        <input type="text" id="nombre" name="nombre" required placeholder="Ej: María López">
+                    </div>
+                    <div class="form-group">
+                        <label for="telefono"><i class="fas fa-phone"></i> Teléfono/WhatsApp *</label>
+                        <input type="tel" id="telefono" name="telefono" required placeholder="Ej: 313 326 5069">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="email"><i class="fas fa-envelope"></i> Email</label>
+                    <input type="email" id="email" name="email" placeholder="ejemplo@correo.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="producto"><i class="fas fa-birthday-cake"></i> Producto *</label>
+                    <select id="producto" name="producto" required>
+                        <option value="">Selecciona un producto</option>
+                        <option value="Tortas Personalizadas">Tortas Personalizadas</option>
+                        <option value="Cupcakes">Cupcakes</option>
+                        <option value="Galletas Decoradas">Galletas Decoradas</option>
+                        <option value="Postres en Copa">Postres en Copa</option>
+                        <option value="Brownies y Blondies">Brownies y Blondies</option>
+                        <option value="Cake Pops">Cake Pops</option>
+                        <option value="Otro">Otro (especificar en mensaje)</option>
+                    </select>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="cantidad"><i class="fas fa-shopping-cart"></i> Cantidad *</label>
+                        <input type="number" id="cantidad" name="cantidad" min="1" value="1" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="fecha"><i class="fas fa-calendar"></i> Fecha de Entrega *</label>
+                        <input type="date" id="fecha" name="fecha" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="mensaje"><i class="fas fa-comment"></i> Detalles del Pedido</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" placeholder="Describe tu pedido: sabores, colores, tema, tamaño, etc."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-submit">
+                    <i class="fab fa-whatsapp"></i> Enviar Pedido por WhatsApp
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- SECCIÓN UBICACIÓN -->
+    <section id="ubicacion" class="ubicacion">
+        <div class="container">
+            <h2 class="section-title">Nuestra Ubicación</h2>
+            <p class="section-subtitle">Visítanos o contáctanos</p>
+            
+            <div class="ubicacion-content">
+                <div class="ubicacion-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Ubicación</h3>
+                            <p>Bogotá, Colombia</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h3>Horario de Atención</h3>
+                            <p>Lunes a Viernes: 8:00 AM - 6:00 PM<br>Sábados: 9:00 AM - 4:00 PM</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Teléfono / WhatsApp</h3>
+                            <p>313 326 5069</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Redes Sociales</h3>
+                            <p>@mariluna_postres</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mapa">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d127202.96953184616!2d-74.15436354999999!3d4.6486259!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f9bfd2da6cb29%3A0x239d635520a33914!2sBogot%C3%A1!5e0!3m2!1ses!2sco!4v1234567890"
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN CONTACTO / REDES SOCIALES -->
+    <section id="contacto" class="contacto">
+        <div class="container">
+            <h2 class="section-title">Síguenos en Redes Sociales</h2>
+            <p class="section-subtitle">Mantente al día con nuestras novedades y promociones</p>
+            
+            <div class="redes-sociales-grande">
+                <a href="https://www.instagram.com/mariluna_postres?igsh=cXo3cnkyMnpidjNv" target="_blank" class="red-social instagram-card">
+                    <i class="fab fa-instagram"></i>
+                    <h3>Instagram</h3>
+                    <p>@mariluna_postres</p>
+                    <span class="btn-seguir">Seguir</span>
+                </a>
+                
+                <a href="https://wa.me/573133265069" target="_blank" class="red-social whatsapp-card">
+                    <i class="fab fa-whatsapp"></i>
+                    <h3>WhatsApp</h3>
+                    <p>313 326 5069</p>
+                    <span class="btn-seguir">Chatear</span>
+                </a>
+                
+                <a href="https://www.facebook.com/mariluna.postres.5" target="_blank" class="red-social facebook-card">
+                    <i class="fab fa-facebook-f"></i>
+                    <h3>Facebook</h3>
+                    <p>Mariluna Postres</p>
+                    <span class="btn-seguir">Me Gusta</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="images/logo.png" alt="Mariluna Postres">
+                        <h3>Mariluna Postres</h3>
+                    </div>
+                    <p>Mi pasión convertida en arte, mi arte en detalle y el detalle en momentos 🧁💕</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#productos">Productos</a></li>
+                        <li><a href="#pedidos">Hacer Pedido</a></li>
+                        <li><a href="#ubicacion">Ubicación</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p><i class="fas fa-phone"></i> 313 326 5069</p>
+                    <p><i class="fab fa-instagram"></i> @mariluna_postres</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Bogotá, Colombia</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Mariluna Postres. Todos los derechos reservados. Hecho con 💕</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón flotante de WhatsApp -->
+    <a href="https://wa.me/573133265069" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
